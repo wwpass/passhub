@@ -1,4 +1,4 @@
-set dist=passhub-backend
+set dist=passhub-backend-biz
 
 rmdir /s /q %dist%
 
@@ -19,9 +19,6 @@ xcopy public %dist%\public /s /i
 
 tar czf %dist%.tgz %dist%
 
-rem scp %dist%.tgz mvv@trial:temp
-
-rem ssh mvv@trial "cd temp; ls -l; ./cp-passhub-public-addon.sh"
 
 rem rmdir /s /q %dist%
 
